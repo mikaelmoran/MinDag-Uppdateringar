@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "version": "1.46.0",
-  "url": "https://raw.githubusercontent.com/mikaelmoran/MinDag-Uppdateringar/main/MMM-MinDag-1.46.0.mdu",
-  "sha256": "b3ad5c48ee465d2b13b6141af9c265165ca0c645226fce0be595871fa93e3839",
+  "version": "1.47.0",
+  "url": "https://raw.githubusercontent.com/mikaelmoran/MinDag-Uppdateringar/main/MMM-MinDag-1.47.0.mdu",
+  "sha256": "357805ce45877998eac93030dee8082b12b28559ebb9cf6bf71993a0b995df8a",
   "notes": [
-    "Kalendrar: visa händelser från iCloud- och Google-kalendrar som kort i tidslinjen.",
-    "Fri tid visas mellan aktiviteter, och liggande skärm får en analog klocka.",
-    "Större och tydligare aktivitetskort på TV.",
-    "Valfri PIN-kod för att ändra schemat, och kopia på USB-minne från webben.",
-    "Skyddar mot ändringar från andra webbsidor."
+    "Nattläge: stillsam himmel med norrsken och en släckare som tonar ned skärmen.",
+    "Sovningar kvar till något roligt, och ett stort Snart-kort före varje byte med valfri mjuk ljudsignal.",
+    "Först–sedan visas stort på skärmen direkt från mobilen.",
+    "Belöningsstjärnor och en veckoremsa med veckans speciella dagar.",
+    "Rättat: Fri tid räknas inte längre som en aktivitet."
   ]
 }
