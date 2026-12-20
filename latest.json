@@ -1,11 +1,10 @@
 {
   "schema": 1,
-  "version": "1.49.0",
-  "url": "https://raw.githubusercontent.com/mikaelmoran/MinDag-Uppdateringar/main/MMM-MinDag-1.49.0.mdu",
-  "sha256": "5d2857ce13b310de813269222bf8e53103bdd8e21e10a7b53adcc04d131fa8d4",
+  "version": "1.49.1",
+  "url": "https://raw.githubusercontent.com/mikaelmoran/MinDag-Uppdateringar/main/MMM-MinDag-1.49.1.mdu",
+  "sha256": "b7d109608a75ca80fc8638356502b93a9fb6a6e42c14dfa66fa86da8d9696a88",
   "notes": [
-    "Uppläsning på Google-högtalare: sök, välj högtalare och provspela i redigeraren.",
-    "Läser upp Snart-kortet, God natt, stjärnor och först–sedan med en svensk röst som skapas på Pi:n.",
-    "Ingen text skickas till Google eller någon annan."
+    "Välj per aktivitet om den ska läsas upp på högtalaren (Fler inställningar → Läs upp på högtalaren).",
+    "Uppläsning på Google-högtalare med svensk röst som skapas på Pi:n."
   ]
 }
