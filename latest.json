@@ -1,13 +1,12 @@
 {
   "schema": 1,
-  "version": "1.47.0",
-  "url": "https://raw.githubusercontent.com/mikaelmoran/MinDag-Uppdateringar/main/MMM-MinDag-1.47.0.mdu",
-  "sha256": "357805ce45877998eac93030dee8082b12b28559ebb9cf6bf71993a0b995df8a",
+  "version": "1.48.0",
+  "url": "https://raw.githubusercontent.com/mikaelmoran/MinDag-Uppdateringar/main/MMM-MinDag-1.48.0.mdu",
+  "sha256": "73d5efa04f01b2eb2210c3cf73a171109e996165a955c6a8312b3a316e25df89",
   "notes": [
-    "Nattläge: stillsam himmel med norrsken och en släckare som tonar ned skärmen.",
-    "Sovningar kvar till något roligt, och ett stort Snart-kort före varje byte med valfri mjuk ljudsignal.",
-    "Först–sedan visas stort på skärmen direkt från mobilen.",
-    "Belöningsstjärnor och en veckoremsa med veckans speciella dagar.",
-    "Rättat: Fri tid räknas inte längre som en aktivitet."
+    "Kalendrar kan visas för barnen eller bara för vuxna.",
+    "Tydligare tid i Nu: hela timmar i stället för stora minuttal, och större kort.",
+    "Mjuk övergång när aktiviteten byts.",
+    "Inställningar i flikar, dagtyper som Skoldag och Helg, och snabbval i mobilen."
   ]
 }
