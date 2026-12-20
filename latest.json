@@ -1,12 +1,11 @@
 {
   "schema": 1,
-  "version": "1.48.0",
-  "url": "https://raw.githubusercontent.com/mikaelmoran/MinDag-Uppdateringar/main/MMM-MinDag-1.48.0.mdu",
-  "sha256": "73d5efa04f01b2eb2210c3cf73a171109e996165a955c6a8312b3a316e25df89",
+  "version": "1.49.0",
+  "url": "https://raw.githubusercontent.com/mikaelmoran/MinDag-Uppdateringar/main/MMM-MinDag-1.49.0.mdu",
+  "sha256": "5d2857ce13b310de813269222bf8e53103bdd8e21e10a7b53adcc04d131fa8d4",
   "notes": [
-    "Kalendrar kan visas för barnen eller bara för vuxna.",
-    "Tydligare tid i Nu: hela timmar i stället för stora minuttal, och större kort.",
-    "Mjuk övergång när aktiviteten byts.",
-    "Inställningar i flikar, dagtyper som Skoldag och Helg, och snabbval i mobilen."
+    "Uppläsning på Google-högtalare: sök, välj högtalare och provspela i redigeraren.",
+    "Läser upp Snart-kortet, God natt, stjärnor och först–sedan med en svensk röst som skapas på Pi:n.",
+    "Ingen text skickas till Google eller någon annan."
   ]
 }
