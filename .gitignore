@@ -3,5 +3,6 @@
 !.gitignore
 !README.md
 !latest.json
+!installera.sh
 !MMM-MinDag-1.46.0.mdu
 !MMM-MinDag-1.46.0.mdu.sha256
