@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "version": "1.50.0",
-  "url": "https://raw.githubusercontent.com/mikaelmoran/MinDag-Uppdateringar/main/MMM-MinDag-1.50.0.mdu",
-  "sha256": "f712c556fe54c5d85008148d293a99e1b6a0f5ce71746ddfaeda3c45e2ca50de",
+  "version": "1.50.1",
+  "url": "https://raw.githubusercontent.com/mikaelmoran/MinDag-Uppdateringar/main/MMM-MinDag-1.50.1.mdu",
+  "sha256": "ce7341869453eb8891f0922c848b76c0ba761eac87b2988b73cc669d272886ab",
   "notes": [
-    "Egen text att läsa upp på varje kort, och välj när den läses upp.",
-    "Uppläsningen kan även spelas på skärmen och TV:n om de har högtalare."
+    "Kortets uppläsning är samlad i en hopfälld grupp som visar läget direkt.",
+    "Egen text att läsa upp per kort, och uppläsning även på skärmen och TV:n."
   ]
 }
