@@ -1,11 +1,13 @@
 {
   "schema": 1,
-  "version": "1.45.13",
-  "url": "https://raw.githubusercontent.com/mikaelmoran/MinDag-Uppdateringar/main/MMM-MinDag-1.45.13.mdu",
-  "sha256": "8749da245897c04ac2ac95c7b5aaec90efa8d8de5197c2dfcb42e23a07aafcfc",
+  "version": "1.46.0",
+  "url": "https://raw.githubusercontent.com/mikaelmoran/MinDag-Uppdateringar/main/MMM-MinDag-1.46.0.mdu",
+  "sha256": "b3ad5c48ee465d2b13b6141af9c265165ca0c645226fce0be595871fa93e3839",
   "notes": [
-    "Automatiska säkerhetskopior valideras och provåterställs i en separat testmapp innan de räknas som klara.",
-    "Systemkontrollen varnar om senaste kopian saknar giltig verifiering.",
-    "För stora JSON- och ZIP-uppladdningar får ett tydligt fel i stället för en bruten anslutning."
+    "Kalendrar: visa händelser från iCloud- och Google-kalendrar som kort i tidslinjen.",
+    "Fri tid visas mellan aktiviteter, och liggande skärm får en analog klocka.",
+    "Större och tydligare aktivitetskort på TV.",
+    "Valfri PIN-kod för att ändra schemat, och kopia på USB-minne från webben.",
+    "Skyddar mot ändringar från andra webbsidor."
   ]
 }
