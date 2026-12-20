@@ -1,10 +1,11 @@
 {
   "schema": 1,
-  "version": "1.50.1",
-  "url": "https://raw.githubusercontent.com/mikaelmoran/MinDag-Uppdateringar/main/MMM-MinDag-1.50.1.mdu",
-  "sha256": "ce7341869453eb8891f0922c848b76c0ba761eac87b2988b73cc669d272886ab",
+  "version": "1.51.0",
+  "url": "https://raw.githubusercontent.com/mikaelmoran/MinDag-Uppdateringar/main/MMM-MinDag-1.51.0.mdu",
+  "sha256": "b9b8f36c8f713460484ea74d0703c39625ac3ebe493838fc2a70f5f3c54d684b",
   "notes": [
-    "Kortets uppläsning är samlad i en hopfälld grupp som visar läget direkt.",
-    "Egen text att läsa upp per kort, och uppläsning även på skärmen och TV:n."
+    "Tysta tider för uppläsningen.",
+    "Säg något nu från mobilen.",
+    "Kalendern ligger nu som en rad i toppraden."
   ]
 }
